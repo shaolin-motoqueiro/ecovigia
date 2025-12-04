@@ -15,27 +15,28 @@
         <div class="login-right">
             <div class="login-container cadastro">
                 <h2>Cadastre-se!</h2> <br>
-                <form action="#" method="post" class="login-form cadastro-form">
+                <form id="registerForm" class="login-form cadastro-form">
+                    <div class="input-group-c">
+                        <label for="nome_usuario">Crie um usuário</label>
+                        <input type="text" id="nome_usuario" name="nome_usuario" placeholder="Insira seu usuário" required>
+                    </div>
                     <div class="input-group-c">
                         <label for="email">Email</label>
                         <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
                     </div>
                     <div class="input-group-c">
-                        <label for="email">Crie um usuário</label>
-                        <input type="user" id="user" name="user" placeholder="Insira seu usuário" required>
-                    </div>
-                    <div class="input-group-c">
-                        <label for="email">Insira seu CNPJ</label>
+                        <label for="cnpj">Insira seu CNPJ</label>
                         <input type="text" id="cnpj" name="cnpj" placeholder="Insira seu CNPJ" required>
                     </div>
                     <div class="input-group-c">
-                        <label for="password">Senha</label>
-                        <input type="password" id="password" name="password" placeholder="Sua senha" required>
+                        <label for="senha">Senha</label>
+                        <input type="password" id="senha" name="senha" placeholder="Sua senha" required>
                     </div>
                     <div class="input-group-c">
-                        <label for="password">Confirme sua senha</label>
-                        <input type="password" id="password" name="password" placeholder="Sua senha" required>
-                    </div> <br>
+                        <label for="confirmar_senha">Confirme sua senha</label>
+                        <input type="password" id="confirmar_senha" name="confirmar_senha" placeholder="Confirme sua senha" required>
+                    </div>
+                    <p id="message" style="color: red; text-align: center;"></p>
                     <button type="submit" class="login-button">Cadastrar</button>
                 </form>
                 <div class="termos">
@@ -52,5 +53,6 @@
         </div>
 
     </div>
+    <script src="/script.js"></script>
 </body>
 </html>

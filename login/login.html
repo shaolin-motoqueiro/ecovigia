@@ -22,14 +22,14 @@
         <div class="login-right">
             <div class="login-container">
                 <h2>Bem-vindo de volta!</h2> <br>
-                <form action="#" method="post" class="login-form">
+                <form id="loginForm" class="login-form">
                     <div class="input-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                        <label for="nome_usuario">Usuário</label>
+                        <input type="text" id="nome_usuario" name="nome_usuario" placeholder="Seu nome de usuário" required>
                     </div>
                     <div class="input-group">
-                        <label for="password">Senha</label>
-                        <input type="password" id="password" name="password" placeholder="Sua senha" required>
+                        <label for="senha">Senha</label>
+                        <input type="password" id="senha" name="senha" placeholder="Sua senha" required>
                     </div>
                     <div class="form-options">
                         <div class="remember-me">
@@ -38,6 +38,7 @@
                         </div>
                         <a href="#" class="forgot-password">Esqueceu a senha?</a>
                     </div>
+                    <p id="message" style="color: red; text-align: center;"></p>
                     <button type="submit" class="login-button">Entrar</button>
                 </form>
                 <div class="signup-link">
@@ -46,5 +47,6 @@
             </div>
         </div>
     </div>
+    <script src="/script.js"></script>
 </body>
 </html>
